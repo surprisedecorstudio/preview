@@ -37,6 +37,18 @@
     .ar-group h3 small { color: var(--muted); font-weight: 600; }
     .ar-group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
     .ar-group li { background: color-mix(in srgb, var(--occ) 8%, #fff); border-radius: 10px; padding: 0.28rem 0.65rem; font-size: 0.9rem; }
+    .ar-all { margin: 0.9rem 1.1rem 0; border-bottom: 0; }
+    .gd-more { border-bottom: 0; }
+    .ar-all > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+      background: #fff; border: 1.5px solid #10343b; border-radius: 14px; padding: 0.75rem 1rem; font-weight: 700; color: #10343b; }
+    .ar-all > summary::-webkit-details-marker { display: none; }
+    .ar-all > summary::after { content: "+"; position: static; transform: none; font-size: 1.3rem; line-height: 1; color: #10343b; }
+    .ar-all[open] > summary::after { content: "−"; transform: none; }
+    .ar-all .ar-groups { padding: 0.7rem 0 0; }
+    .gd-more { padding: 1.6rem 1.1rem 0; color: var(--muted); font-size: 0.85rem; }
+    .gd-more > summary { cursor: pointer; width: max-content; }
+    .gd-more ul { margin: 0.5rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
+    .gd-more a { color: var(--muted); }
     .ar-map { display: block; margin: 0 1.1rem; width: calc(100% - 2.2rem); height: 300px; border: 0; border-radius: 18px; }
     .gd-note { padding: 0.6rem 1.1rem 0; color: var(--muted); }
     .gd-end { padding: 0 1.1rem 1rem; }
@@ -47,6 +59,7 @@
       .gd-box .gd-list { grid-template-columns: 1fr 1fr; gap: 0.7rem 2rem; }
       .ar-chips { padding: 0; }
       .ar-groups { padding: 0; grid-template-columns: 1fr 1fr; gap: 1rem; }
+      .ar-all, .gd-more { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
       .ar-group:last-child { grid-column: 1 / -1; }
       .ar-map { margin: 0; width: 100%; height: 380px; }
     }
@@ -81,7 +94,7 @@
       <h2 class="ev-h">Real setups by our team</h2>
       <ul class="ev-photos"><li><a href="/preview/look/birthday-055/"><img src="/preview/images/thumbs/birthday-055.webp" alt="Rose Gold &amp; White Balloon Birthday" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-066/"><img src="/preview/images/thumbs/birthday-066.webp" alt="Pink &amp; Gold Neon Birthday" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-021/"><img src="/preview/images/thumbs/birthday-021.webp" alt="Royal Blue &amp; White Birthday" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-081/"><img src="/preview/images/thumbs/birthday-081.webp" alt="White &amp; Gold Birthday Arch" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-126/"><img src="/preview/images/thumbs/birthday-126.webp" alt="Black, Gold &amp; White Luxury Birthday" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-114/"><img src="/preview/images/thumbs/birthday-114.webp" alt="50th Birthday Black &amp; Gold" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-077/"><img src="/preview/images/thumbs/birthday-077.webp" alt="65th Birthday Royal Theme" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-109/"><img src="/preview/images/thumbs/birthday-109.webp" alt="25th Birthday Special" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-098/"><img src="/preview/images/thumbs/birthday-098.webp" alt="Neon Ring 25th Birthday (Outdoor)" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-150/"><img src="/preview/images/thumbs/birthday-150.webp" alt="Balcony Birthday Candle Setup" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-102/"><img src="/preview/images/thumbs/birthday-102.webp" alt="Poolside Birthday Night" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/birthday-054/"><img src="/preview/images/thumbs/birthday-054.webp" alt="Pink, White &amp; Gold Birthday" loading="lazy" width="440" height="550" /></a></li></ul>
       <h2 class="ev-h">More ideas</h2>
-      <ul class="ev-others"><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-party-planning-ahmedabad/"><span aria-hidden="true">📝</span> Birthday party planning</a></li><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-decoration-ideas-at-home/"><span aria-hidden="true">🎂</span> Birthday ideas at home</a></li><li style="--occ: #d7263d"><a href="/preview/decoration-ideas/anniversary-room-decoration-ideas/"><span aria-hidden="true">💞</span> Anniversary &amp; room ideas</a></li><li style="--occ: #c98a00"><a href="/preview/decoration-ideas/haldi-mehndi-decoration-ideas/"><span aria-hidden="true">💛</span> Haldi &amp; mehndi ideas</a></li><li style="--occ: #10343b"><a href="/preview/areas/"><span aria-hidden="true">📍</span> Areas we serve</a></li></ul>
+      <ul class="ev-others"><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-decoration-ideas-at-home/"><span aria-hidden="true">🎂</span> Birthday ideas at home</a></li><li style="--occ: #d7263d"><a href="/preview/decoration-ideas/anniversary-room-decoration-ideas/"><span aria-hidden="true">💞</span> Anniversary &amp; room ideas</a></li><li style="--occ: #c98a00"><a href="/preview/decoration-ideas/haldi-mehndi-decoration-ideas/"><span aria-hidden="true">💛</span> Haldi &amp; mehndi ideas</a></li><li style="--occ: #10343b"><a href="/preview/areas/"><span aria-hidden="true">📍</span> Areas we serve</a></li></ul>
 
       <div class="pad gd-end">
         <div class="contact-row">
