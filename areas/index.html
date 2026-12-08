@@ -9,6 +9,7 @@
   <link rel="canonical" href="https://surprisedecorstudio.in/preview/areas/" />
   <meta name="theme-color" content="#2e2a8c" />
   <link rel="icon" href="/preview/favicon.ico" />
+  <link rel="manifest" href="/preview/manifest.webmanifest" />
   <link rel="stylesheet" href="/preview/fonts/fonts.css" />
   <link rel="stylesheet" href="/preview/style.css?v=8" />
   <meta property="og:type" content="article" />
@@ -19,54 +20,82 @@
   <meta property="og:url" content="https://surprisedecorstudio.in/preview/areas/" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://surprisedecorstudio.in/preview/"}, {"@type": "ListItem", "position": 2, "name": "Areas we serve", "item": "https://surprisedecorstudio.in/preview/areas/"}]}</script>
   <style>
-    .lk { max-width: 760px; margin: 0 auto; padding: 0 1rem 2.5rem; }
-    .lk-top { display: flex; align-items: center; gap: .75rem; padding: .9rem 0; }
-    .lk-top a { color: var(--ink); }
-    .lk-crumb { font-size: .92rem; color: var(--muted); margin: 0 0 .6rem; }
-    .lk-crumb a { color: var(--muted); }
-    .lk h1 { font-size: clamp(1.55rem, 5vw, 2.3rem); line-height: 1.2; margin: .4rem 0 .6rem; }
-    .lk h2 { font-size: 1.3rem; margin: 2.2rem 0 .7rem; }
-    .lk-lead { font-size: 1.1rem; }
-    .gd-card { background: #fff; border-radius: 18px; overflow: hidden; margin: 1rem 0; }
-    .gd-card img { display: block; width: 100%; height: auto; }
-    .gd-card .gd-body { padding: .9rem 1rem 1.1rem; }
-    .gd-card h2, .gd-card h3 { margin: 0 0 .4rem; font-size: 1.25rem; }
-    .gd-card h2 a { color: var(--ink); }
-    .gd-card ul { margin: .3rem 0 .8rem; padding-left: 1.2rem; color: var(--muted); }
-    .gd-price { font-weight: 700; margin: 0 0 .8rem; }
-    .lk-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
-    .lk-tile { display: block; text-decoration: none; color: var(--ink); background: #fff; border-radius: 14px; overflow: hidden; }
-    .lk-tile img { display: block; width: 100%; height: auto; aspect-ratio: 440 / 366; object-fit: cover; }
-    .lk-tile span { display: block; padding: .45rem .6rem .6rem; font-size: .92rem; font-weight: 600; line-height: 1.3; }
-    .gd-tips li { margin: .35rem 0; }
-    .gd-cta { display: grid; gap: .6rem; margin: 1.6rem 0 0; }
-    .ar-chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
-    .ar-chips li { background: #fff; border-radius: 999px; padding: .4rem .9rem; font-weight: 600; }
-    .ar-map { width: 100%; height: 320px; border: 0; border-radius: 18px; }
-    .ev-list { list-style: none; padding: 0; display: grid; gap: .5rem; }
-    .ev-list a { display: flex; justify-content: space-between; gap: 1rem; background: #fff; border-radius: 14px; padding: .8rem 1rem; text-decoration: none; color: var(--ink); font-weight: 600; }
-    .ev-list small { color: var(--muted); font-weight: 400; }
-    .lk-foot { margin-top: 2rem; font-size: .95rem; color: var(--muted); }
-    .lk-foot a { color: var(--indigo); }
-    @media (min-width: 700px) { .gd-card { display: grid; grid-template-columns: 280px 1fr; } .gd-card > img, .gd-card > a img { height: 100%; min-height: 240px; object-fit: cover; } .gd-cta { grid-template-columns: 1fr 1fr; } .lk-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .gd-lead { padding: 0 1.1rem; }
+    .ev-photos img { height: auto; }
+    .gd-box { margin: 0.8rem 1.1rem 0; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1rem 1.1rem; }
+    .gd-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+    .gd-list li { padding-left: 1.6rem; position: relative; }
+    .gd-list li::before { content: "✓"; position: absolute; left: 0; color: var(--wa); font-weight: 800; }
+    .gd-steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 0.7rem; }
+    .gd-steps li { counter-increment: s; padding-left: 2.6rem; position: relative; min-height: 2rem; }
+    .gd-steps li::before { content: counter(s); position: absolute; left: 0; top: -0.1rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--occ-dark, var(--indigo)); color: #fff; font-weight: 800; display: grid; place-items: center; }
+    .ar-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0 1.1rem; list-style: none; margin: 0; }
+    .ar-chips li { border: 1.5px solid var(--occ); border-radius: 12px; padding: 0.4rem 0.85rem; font-weight: 600; background: #fff; }
+    .ar-map { display: block; margin: 0 1.1rem; width: calc(100% - 2.2rem); height: 300px; border: 0; border-radius: 18px; }
+    .gd-note { padding: 0.6rem 1.1rem 0; color: var(--muted); }
+    .gd-end { padding: 0 1.1rem 1rem; }
+    .ev-banner .btn-wa { background: var(--wa); color: #fff; }
+    @media (min-width: 1024px) {
+      .gd-lead, .gd-note, .gd-end { padding-left: 0; padding-right: 0; }
+      .gd-box { margin: 0.8rem 0 0; padding: 1.4rem 1.6rem; }
+      .gd-box .gd-list { grid-template-columns: 1fr 1fr; gap: 0.7rem 2rem; }
+      .ar-chips { padding: 0; }
+      .ar-map { margin: 0; width: 100%; height: 380px; }
+    }
 </style>
 </head>
 <body>
-  <main class="lk">
-    <header class="lk-top"><a class="top-brand" href="/preview/"><span aria-hidden="true">🎈</span> Surprise Decor</a></header>
-    <p class="lk-crumb"><a href="/preview/">Home</a></p>
-    <h1>Decoration in Ahmedabad &amp; Gandhinagar – Areas We Serve</h1>
-    <p class="lk-lead">Surprise Decor Studio sets up birthday, anniversary, proposal, baby shower, haldi and mehndi, Navratri and Ganpati, and office decorations at homes, hotel rooms, banquet halls and offices across Ahmedabad and Gandhinagar.</p>
-    <h2>Areas we cover</h2>
-    <ul class="ar-chips"><li>Satellite</li><li>Bopal</li><li>SG Highway</li><li>Prahlad Nagar</li><li>Vastrapur</li><li>Navrangpura</li><li>Maninagar</li><li>Thaltej</li><li>Chandkheda</li><li>Gota</li><li>Gandhinagar</li></ul>
-    <p>Your area is not in the list? Ask us on WhatsApp.</p>
-    <h2>Find us on Google Maps</h2>
-    <iframe class="ar-map" title="Surprise Decor Studio on Google Maps" src="https://maps.google.com/maps?cid=1172877703887916642&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    <h2>What we decorate</h2>
-    <ul class="ev-list"><li><a href="/preview/birthday/">Birthday decoration <small>from ₹1,499</small></a></li><li><a href="/preview/anniversary/">Anniversary decoration <small>from ₹2,499</small></a></li><li><a href="/preview/proposal-room/">Proposal &amp; romantic room decoration <small>from ₹1,999</small></a></li><li><a href="/preview/baby-naming/">Baby shower &amp; naming decoration <small>from ₹2,499</small></a></li><li><a href="/preview/haldi-mehndi/">Haldi &amp; mehndi decoration <small>from ₹5,999</small></a></li><li><a href="/preview/navratri-ganpati/">Navratri &amp; Ganpati decoration <small>from ₹3,499</small></a></li><li><a href="/preview/office/">Office &amp; corporate decoration <small>price on request</small></a></li></ul>
-    <div class="gd-cta"><a class="btn btn-wa" href="/preview/#book">Book your decoration</a><a class="btn btn-ink" href="/preview/decoration-ideas/">See decoration ideas</a></div>
+  <div class="app">
+    <header class="top">
+      <a class="top-brand" href="/preview/"><span aria-hidden="true">🎈</span> Surprise Decor</a>
+      <nav class="top-nav" aria-label="Main">
+        <a href="/preview/#home">Home</a><a href="/preview/decoration-ideas/">Ideas</a><a href="/preview/#packages">Packages</a><a href="/preview/#book">Book</a>
+      </nav>
+      <a class="btn btn-wa btn-small top-wa" target="_blank" rel="noopener" href="https://wa.me/916350613846?text=Hi%20Surprise%20Decor%20Studio%21%20I%27d%20like%20to%20book%20a%20decoration.">Book on WhatsApp</a>
+      <a class="icon-btn call" href="tel:+916350613846" aria-label="Call 6350613846"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
+    </header>
+    <main id="main">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/preview/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Areas we serve</span></nav>
+      <div class="ev-banner" style="--occ: #10343b; --occ-dark: #10343b">
+        <div class="ev-text">
+          <p class="ev-icon" aria-hidden="true">📍</p>
+          <h1>Decoration in Ahmedabad &amp; Gandhinagar</h1>
+          <p class="ev-line">We set up birthday, anniversary, proposal, baby shower, haldi and mehndi, Navratri and Ganpati, and office decorations at homes, hotel rooms, banquet halls and offices.</p>
+          <p class="ev-meta">11 areas <span class="ev-count">Open 24 hours</span></p>
+          <div class="ev-btns"><a class="btn btn-ink" href="/preview/#book">Book your decoration</a><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/916350613846?text=Hi%20Surprise%20Decor%20Studio%21%20I%27d%20like%20to%20book%20a%20decoration.">Ask on WhatsApp</a></div>
+        </div>
+        <div class="ev-pics" aria-hidden="true"><img src="/preview/images/birthday-055.webp" alt="" /><img src="/preview/images/thumbs/couples-103.webp" alt="" loading="lazy" /><img src="/preview/images/thumbs/pooja-213.webp" alt="" loading="lazy" /></div>
+      </div>
+      <h2 class="ev-h">Areas we cover</h2>
+      <ul class="ar-chips" style="--occ: #10343b"><li>Satellite</li><li>Bopal</li><li>SG Highway</li><li>Prahlad Nagar</li><li>Vastrapur</li><li>Navrangpura</li><li>Maninagar</li><li>Thaltej</li><li>Chandkheda</li><li>Gota</li><li>Gandhinagar</li></ul>
+      <p class="gd-note">Your area is not in the list? Ask us on WhatsApp.</p>
+      <h2 class="ev-h">Find us on Google Maps</h2>
+      <iframe class="ar-map" title="Surprise Decor Studio on Google Maps" src="https://maps.google.com/maps?cid=1172877703887916642&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <h2 class="ev-h">What we decorate</h2>
+      <ul class="ev-cards"><li><a class="ev-card" href="/preview/birthday/"><span class="ev-card-pic"><img src="/preview/images/thumbs/birthday-066.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">🎂 Occasion</span><span class="prow-name">Birthday</span><span class="ev-items"><span>Balloons, neon names, kids themes and milestone birthdays</span></span><span class="prow-price"><small>Starting from</small> ₹1,499</span><span class="ev-view">See setups</span></span></a></li><li><a class="ev-card" href="/preview/anniversary/"><span class="ev-card-pic"><img src="/preview/images/thumbs/anniversary-019.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">💞 Occasion</span><span class="prow-name">Anniversary</span><span class="ev-items"><span>Balloon rings, hearts and couple name boards</span></span><span class="prow-price"><small>Starting from</small> ₹2,499</span><span class="ev-view">See setups</span></span></a></li><li><a class="ev-card" href="/preview/proposal-room/"><span class="ev-card-pic"><img src="/preview/images/thumbs/couples-103.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">💍 Occasion</span><span class="prow-name">Proposal &amp; room</span><span class="ev-items"><span>Marry-me setups, romantic rooms and bride-to-be nights</span></span><span class="prow-price"><small>Starting from</small> ₹1,999</span><span class="ev-view">See setups</span></span></a></li><li><a class="ev-card" href="/preview/baby-naming/"><span class="ev-card-pic"><img src="/preview/images/thumbs/baby-106.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">👶 Occasion</span><span class="prow-name">Baby shower &amp; naming</span><span class="ev-items"><span>Baby shower, welcome home and naming ceremony</span></span><span class="prow-price"><small>Starting from</small> ₹2,499</span><span class="ev-view">See setups</span></span></a></li><li><a class="ev-card" href="/preview/haldi-mehndi/"><span class="ev-card-pic"><img src="/preview/images/thumbs/haldi-010.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">💛 Occasion</span><span class="prow-name">Haldi &amp; mehndi</span><span class="ev-items"><span>Marigold backdrops, umbrellas, seating and swings</span></span><span class="prow-price"><small>Starting from</small> ₹5,999</span><span class="ev-view">See setups</span></span></a></li><li><a class="ev-card" href="/preview/navratri-ganpati/"><span class="ev-card-pic"><img src="/preview/images/thumbs/pooja-213.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">🪔 Occasion</span><span class="prow-name">Navratri &amp; Ganpati</span><span class="ev-items"><span>Mata ki chowki, mandap and floral darbar</span></span><span class="prow-price"><small>Starting from</small> ₹3,499</span><span class="ev-view">See setups</span></span></a></li><li><a class="ev-card" href="/preview/office/"><span class="ev-card-pic"><img src="/preview/images/thumbs/birthday-126.webp" alt="" loading="lazy" width="440" height="440" /></span><span class="ev-card-body"><span class="prow-kind">🏢 Occasion</span><span class="prow-name">Office &amp; corporate</span><span class="ev-items"><span>Your company name and colours, at your office or banquet</span></span><span class="prow-price">On request</span><span class="ev-view">See setups</span></span></a></li></ul>
+      <h2 class="ev-h">Decoration ideas</h2>
+      <ul class="ev-others"><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-decoration-ideas-at-home/"><span aria-hidden="true">🎂</span> Birthday ideas at home</a></li><li style="--occ: #2e2a8c"><a href="/preview/decoration-ideas/midnight-birthday-surprise-ideas/"><span aria-hidden="true">🌙</span> Midnight surprise ideas</a></li><li style="--occ: #d7263d"><a href="/preview/decoration-ideas/anniversary-room-decoration-ideas/"><span aria-hidden="true">💞</span> Anniversary &amp; room ideas</a></li><li style="--occ: #c98a00"><a href="/preview/decoration-ideas/haldi-mehndi-decoration-ideas/"><span aria-hidden="true">💛</span> Haldi &amp; mehndi ideas</a></li></ul>
 
-    <p class="lk-foot">Surprise Decor Studio · Ahmedabad, Gujarat · <a href="tel:+916350613846">+91 63506 13846</a> · <a href="https://maps.google.com/?cid=1172877703887916642" rel="noopener">Find us on Google Maps</a> · <a href="/preview/decoration-ideas/">Decoration ideas</a> · <a href="/preview/areas/">Areas we serve</a></p>
-  </main>
+      <div class="pad gd-end">
+        <div class="contact-row">
+          <a href="tel:+916350613846" class="c-tile"><span aria-hidden="true">📞</span>Call</a>
+          <a href="https://wa.me/916350613846?text=Hi%20Surprise%20Decor%20Studio%21%20I%27d%20like%20to%20book%20a%20decoration." target="_blank" rel="noopener" class="c-tile"><span aria-hidden="true">💬</span>WhatsApp</a>
+          <a href="https://www.instagram.com/surprise_decor_studio_amd/" target="_blank" rel="noopener" class="c-tile"><span aria-hidden="true">📷</span>Instagram</a>
+        </div>
+        <div class="g-links">
+          <a class="btn btn-line btn-small" href="https://maps.google.com/?cid=1172877703887916642" target="_blank" rel="noopener"><span aria-hidden="true">📍</span> Find us on Google Maps</a>
+          <a class="btn btn-line btn-small" href="https://search.google.com/local/writereview?placeid=ChIJuxWEOACRXjkRYg43uQ7mRhA" target="_blank" rel="noopener"><span aria-hidden="true">⭐</span> Review us on Google</a>
+        </div>
+        <p class="foot">© 2026 Surprise Decor Studio, Ahmedabad.</p>
+        <p class="foot foot-links"><a href="/preview/decoration-ideas/">Decoration ideas</a> · <a href="/preview/areas/">Areas we serve</a></p>
+      </div>
+    </main>
+    <nav class="tabbar" aria-label="App sections">
+      <a href="/preview/#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+      <a href="/preview/#ideas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.1A6 6 0 0 0 12 3zM9.5 20h5"/></svg><span>Ideas</span></a>
+      <a href="/preview/#packages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM2 4h20v4H2zM12 4v16"/></svg><span>Packages</span></a>
+      <a href="/preview/#book"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM8 3v5M16 3v5M4 10h16"/></svg><span>Book</span></a>
+    </nav>
+  </div>
 </body>
 </html>
