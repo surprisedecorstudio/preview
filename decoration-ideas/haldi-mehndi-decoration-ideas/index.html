@@ -31,6 +31,12 @@
     .gd-steps li::before { content: counter(s); position: absolute; left: 0; top: -0.1rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--occ-dark, var(--indigo)); color: #fff; font-weight: 800; display: grid; place-items: center; }
     .ar-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0 1.1rem; list-style: none; margin: 0; }
     .ar-chips li { border: 1.5px solid var(--occ); border-radius: 12px; padding: 0.4rem 0.85rem; font-weight: 600; background: #fff; }
+    .ar-groups { display: grid; gap: 0.6rem; padding: 0 1.1rem; }
+    .ar-group { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 0.9rem 1rem; }
+    .ar-group h3 { margin: 0 0 0.6rem; font-size: 1rem; }
+    .ar-group h3 small { color: var(--muted); font-weight: 600; }
+    .ar-group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .ar-group li { background: color-mix(in srgb, var(--occ) 8%, #fff); border-radius: 10px; padding: 0.28rem 0.65rem; font-size: 0.9rem; }
     .ar-map { display: block; margin: 0 1.1rem; width: calc(100% - 2.2rem); height: 300px; border: 0; border-radius: 18px; }
     .gd-note { padding: 0.6rem 1.1rem 0; color: var(--muted); }
     .gd-end { padding: 0 1.1rem 1rem; }
@@ -40,6 +46,8 @@
       .gd-box { margin: 0.8rem 0 0; padding: 1.4rem 1.6rem; }
       .gd-box .gd-list { grid-template-columns: 1fr 1fr; gap: 0.7rem 2rem; }
       .ar-chips { padding: 0; }
+      .ar-groups { padding: 0; grid-template-columns: 1fr 1fr; gap: 1rem; }
+      .ar-group:last-child { grid-column: 1 / -1; }
       .ar-map { margin: 0; width: 100%; height: 380px; }
     }
 </style>
@@ -71,7 +79,7 @@
       <h2 class="ev-h">Real setups by our team</h2>
       <ul class="ev-photos"><li><a href="/preview/look/haldi-010/"><img src="/preview/images/thumbs/haldi-010.webp" alt="Royal Haldi Ceremony" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-006/"><img src="/preview/images/thumbs/haldi-006.webp" alt="Royal Mehndi Ceremony" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-008/"><img src="/preview/images/thumbs/haldi-008.webp" alt="Haldi Ceremony with Urli" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-007/"><img src="/preview/images/thumbs/haldi-007.webp" alt="Yellow Mehndi Seating" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-009/"><img src="/preview/images/thumbs/haldi-009.webp" alt="Green Mehndi Backdrop" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-011/"><img src="/preview/images/thumbs/haldi-011.webp" alt="Mehndi Lounge Setup" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-012/"><img src="/preview/images/thumbs/haldi-012.webp" alt="Haldi Floral Frame" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-003/"><img src="/preview/images/thumbs/haldi-003.webp" alt="Mehndi Stage" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-005/"><img src="/preview/images/thumbs/haldi-005.webp" alt="Haldi Umbrella Decor" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-030/"><img src="/preview/images/thumbs/haldi-030.webp" alt="Floral Ring Mehndi" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-031/"><img src="/preview/images/thumbs/haldi-031.webp" alt="Royal Haldi Throne" loading="lazy" width="440" height="550" /></a></li><li><a href="/preview/look/haldi-032/"><img src="/preview/images/thumbs/haldi-032.webp" alt="Colourful Mehndi Kites" loading="lazy" width="440" height="550" /></a></li></ul>
       <h2 class="ev-h">More ideas</h2>
-      <ul class="ev-others"><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-decoration-ideas-at-home/"><span aria-hidden="true">🎂</span> Birthday ideas at home</a></li><li style="--occ: #2e2a8c"><a href="/preview/decoration-ideas/midnight-birthday-surprise-ideas/"><span aria-hidden="true">🌙</span> Midnight surprise ideas</a></li><li style="--occ: #d7263d"><a href="/preview/decoration-ideas/anniversary-room-decoration-ideas/"><span aria-hidden="true">💞</span> Anniversary &amp; room ideas</a></li><li style="--occ: #10343b"><a href="/preview/areas/"><span aria-hidden="true">📍</span> Areas we serve</a></li></ul>
+      <ul class="ev-others"><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-party-planning-ahmedabad/"><span aria-hidden="true">📝</span> Birthday party planning</a></li><li style="--occ: #ff3d8b"><a href="/preview/decoration-ideas/birthday-decoration-ideas-at-home/"><span aria-hidden="true">🎂</span> Birthday ideas at home</a></li><li style="--occ: #2e2a8c"><a href="/preview/decoration-ideas/midnight-birthday-surprise-ideas/"><span aria-hidden="true">🌙</span> Midnight surprise ideas</a></li><li style="--occ: #d7263d"><a href="/preview/decoration-ideas/anniversary-room-decoration-ideas/"><span aria-hidden="true">💞</span> Anniversary &amp; room ideas</a></li><li style="--occ: #10343b"><a href="/preview/areas/"><span aria-hidden="true">📍</span> Areas we serve</a></li></ul>
 
       <div class="pad gd-end">
         <div class="contact-row">
